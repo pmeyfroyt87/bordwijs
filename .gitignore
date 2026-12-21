@@ -1,0 +1,8 @@
+node_modules/
+dist/
+coverage/
+.DS_Store
+*.local
+.claude/
+# Raw nutrition downloads (NEVO/USDA) stay local; only the converted data files are committed.
+data/raw/
